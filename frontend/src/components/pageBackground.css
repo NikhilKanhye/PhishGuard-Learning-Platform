@@ -1,0 +1,37 @@
+/* Styles animated page backgrounds. */
+.pgbg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;animation:pgbgIn .7s ease both}
+.pgbg svg{position:absolute;inset:0;width:100%;height:100%}
+@keyframes pgbgIn{from{opacity:0}to{opacity:1}}
+
+.pgbg .a{transform-box:fill-box;transform-origin:center;animation-duration:var(--t,6s);animation-delay:var(--d,0s);animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.pgbg .f{animation-name:pgF;animation-direction:alternate}
+.pgbg .pp{animation-name:pgPp;animation-direction:alternate}
+.pgbg .bob{animation-name:pgBob}
+.pgbg .sw{animation-name:pgSw}
+.pgbg .dg{animation-name:pgDg;animation-direction:alternate;transform-origin:50% 0}
+.pgbg .sp{animation-name:pgSp;animation-timing-function:linear}
+.pgbg .spr{animation-name:pgSp;animation-timing-function:linear;animation-direction:reverse}
+.pgbg .pop{animation-name:pgPop}
+.pgbg .rs{animation-name:pgRs;animation-timing-function:linear}
+.pgbg .dv{animation-name:pgDv;animation-timing-function:linear}
+.pgbg .gr{animation-name:pgGr;transform-origin:50% 100%}
+.pgbg .tg{animation-name:pgTg}
+.pgbg .bl{animation-name:pgBl;animation-direction:alternate}
+.pgbg .dw{stroke-dasharray:1;stroke-dashoffset:0;animation-name:pgDw}
+.pgbg .fl{stroke-dasharray:8 12;animation:pgFl 1.6s linear infinite}
+
+/* Defines background animation movements. */
+@keyframes pgF{from{transform:translateY(-12px) rotate(-3deg)}to{transform:translateY(12px) rotate(3deg)}}
+@keyframes pgPp{from{transform:scale(.94)}to{transform:scale(1.08)}}
+@keyframes pgBob{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-20px) scale(1.07)}}
+@keyframes pgSw{0%,100%{transform:translate(-34px,12px) rotate(-8deg)}50%{transform:translate(44px,-16px) rotate(8deg)}}
+@keyframes pgDg{from{transform:rotate(-9deg) translateY(-6px)}to{transform:rotate(9deg) translateY(8px)}}
+@keyframes pgSp{to{transform:rotate(360deg)}}
+@keyframes pgPop{0%,12%{transform:scale(0);opacity:0}28%,68%{transform:scale(1);opacity:1}84%,100%{transform:scale(0);opacity:0}}
+@keyframes pgRs{0%{transform:translateY(70px);opacity:0}15%,80%{opacity:1}100%{transform:translateY(-140px);opacity:0}}
+@keyframes pgDv{0%{transform:translate(-90px,60px);opacity:0}20%,75%{opacity:1}100%{transform:translate(170px,-100px);opacity:0}}
+@keyframes pgGr{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+@keyframes pgTg{0%,35%{transform:translateX(0)}55%,90%{transform:translateX(-38px)}100%{transform:translateX(0)}}
+@keyframes pgBl{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,45px) scale(1.18)}}
+@keyframes pgDw{0%{stroke-dashoffset:1}55%,100%{stroke-dashoffset:0}}
+@keyframes pgFl{to{stroke-dashoffset:-20}}

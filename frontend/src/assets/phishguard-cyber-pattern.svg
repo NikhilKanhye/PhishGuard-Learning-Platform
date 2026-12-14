@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<!-- Draws the cybersecurity background pattern. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 120H640M0 240H640M0 360H640M120 0V480M240 0V480M360 0V480M480 0V480M600 0V480" stroke="#57b7bc" stroke-opacity=".17" stroke-width="1"/>
+<g stroke="#159b9e" stroke-width="4" opacity=".48" transform="translate(76 66) rotate(-12)">
+<rect width="70" height="48" rx="8"/><path d="M3 6L35 29L67 6"/><circle cx="65" cy="47" r="13" fill="#e6f8f6"/><path d="M59 47l4 4 8-10" stroke="#087d78"/>
+</g>
+<g stroke="#785ac9" stroke-width="4" opacity=".43" transform="translate(407 188) rotate(12)">
+<rect width="83" height="54" rx="8"/><path d="M4 7l37 28L79 7"/><circle cx="79" cy="53" r="15" fill="#f4efff"/><path d="M79 43v12m0 6v1"/>
+</g>
+<g stroke="#159b9e" stroke-width="4" opacity=".38" transform="translate(204 351) rotate(8)">
+<path d="M33 0l31 12v24c0 24-18 40-31 46C20 76 2 60 2 36V12z"/><path d="M20 39l9 9 18-20"/>
+</g>
+<path d="M155 90l80 60h130M485 260l-75 60h-75" stroke="#4b9cb8" stroke-width="2" stroke-dasharray="7 10" opacity=".3"/>
+<circle cx="235" cy="150" r="5" fill="#159b9e" stroke="none" opacity=".45"/>
+<circle cx="410" cy="320" r="5" fill="#785ac9" stroke="none" opacity=".45"/>
+</g></svg>
